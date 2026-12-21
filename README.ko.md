@@ -1,6 +1,8 @@
 # sbom-gate-mcp
 
 [![Glama](https://glama.ai/mcp/servers/voni1004-png/sbom-gate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/voni1004-png/sbom-gate-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-voni1004-png-sbom-gate-mcp-ec0b78c6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-voni1004-png-sbom-gate-mcp-ec0b78c6)
+
 
 의존성·**SBOM**·**라이선스** 공급망을 레지스트리/OSV API 호출·서브프로세스·네트워크 없이 오프라인으로 점검하는 MCP 서버 겸 CLI입니다. CycloneDX JSON(1.4/1.5/1.6)·SPDX JSON(2.2/2.3) SBOM을 검증하고, lockfile·매니페스트(`package-lock.json`, `uv.lock`, `poetry.lock`, `requirements.txt`, `Cargo.lock`, `go.sum`, `pyproject.toml`, `package.json`)의 버전·해시 미고정, 비HTTPS 소스, URL 내 인증정보를 감사하며, SPDX 라이선스 식 정책 검사, 릴리스 간 공급망 리스크 비교, 결정적 CycloneDX 1.5 스냅샷 생성을 제공합니다.
 
