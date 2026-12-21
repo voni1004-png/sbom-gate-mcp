@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sbom-gate": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/voni1004-png/sbom-gate-mcp.git",
+        "sbom-gate-mcp"
+      ],
+      "env": {
+        "SBOMGATE_ALLOWED_DIRS": "."
+      }
+    }
+  }
+}
