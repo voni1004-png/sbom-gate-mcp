@@ -2,6 +2,8 @@
 
 [![smithery badge](https://smithery.ai/badge/sbom-gate-mcp)](https://smithery.ai/server/sbom-gate-mcp)
 [![Glama](https://glama.ai/mcp/servers/voni1004-png/sbom-gate-mcp/badges/score.svg)](https://glama.ai/mcp/servers/voni1004-png/sbom-gate-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-voni1004-png-sbom-gate-mcp-ec0b78c6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-voni1004-png-sbom-gate-mcp-ec0b78c6)
+
 
 Offline MCP server and CLI for dependency, **SBOM** and **license** supply-chain checks. It validates CycloneDX JSON (1.4/1.5/1.6) and SPDX JSON (2.2/2.3) SBOMs, audits lockfiles and manifests (`package-lock.json`, `uv.lock`, `poetry.lock`, `requirements.txt`, `Cargo.lock`, `go.sum`, `pyproject.toml`, `package.json`) for unpinned versions, missing hashes, non-HTTPS sources and embedded credentials, checks SPDX license expressions against policies, compares supply-chain risk between releases, and generates deterministic CycloneDX 1.5 snapshots. It never contacts a registry or vulnerability API, never runs subprocesses and never uses the network.
 
